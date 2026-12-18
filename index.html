@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="حضانة الإيمان بقرية عمار، ببا، بني سويف. تعليم ورعاية واهتمام بالأطفال.">
+<title>حضانة الإيمان | Al Eman Nursery</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:#fffdf8;color:#263448}
+:root{--green:#168b68;--dark:#155642;--pink:#ff8fa8;--yellow:#ffcc62}
+header{background:white;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 3px 20px #0000000c}
+.logo{font-size:23px;font-weight:900;color:var(--green)}
+.logo span{color:var(--pink)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#354258;font-weight:700;font-size:13px}
+nav a:hover{color:var(--green)}
+.hero{padding:75px 7%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;background:linear-gradient(130deg,#e5f8ef,#fff4df,#fff0f4)}
+.hero h1{font-size:45px;line-height:1.6;color:var(--dark);font-weight:900}
+.hero h1 span{color:var(--pink)}
+.hero p{font-size:16px;line-height:2.1;color:#596477;margin:15px 0 25px}
+.btn{display:inline-block;background:var(--green);color:white;padding:13px 25px;border-radius:30px;text-decoration:none;font-weight:800;border:0;font-family:inherit;cursor:pointer;transition:.3s}
+.btn:hover{background:var(--dark);transform:translateY(-2px)}
+.hero img{width:100%;height:360px;object-fit:cover;border-radius:35px 90px 35px 90px;box-shadow:0 15px 35px #168b6822}
+section{padding:70px 7%}
+.heading{text-align:center;margin-bottom:38px}
+.heading small{color:var(--pink);font-weight:900;font-size:15px}
+.heading h2{font-size:32px;color:var(--dark);margin-top:5px}
+.heading p{color:#7b8491;margin-top:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about img{width:100%;height:310px;object-fit:cover;border-radius:25px}
+.about h3{font-size:26px;color:var(--green);margin-bottom:15px}
+.about p{line-height:2.2;color:#687386}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:27px 20px;border-radius:22px;text-align:center;box-shadow:0 8px 28px #26364a0d;border:1px solid #f1f1ec;transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.emoji{font-size:42px}
+.card h3{margin:12px;color:var(--dark)}
+.card p{color:#7b8491;line-height:1.9;font-size:14px}
+.programs{background:#eff9f4}
+.program-card{background:white;border-radius:22px;overflow:hidden;box-shadow:0 8px 20px #00000008}
+.program-card img{width:100%;height:180px;object-fit:cover}
+.program-card div{padding:18px}
+.program-card h3{color:var(--dark);margin-bottom:7px}
+.program-card p{font-size:14px;color:#7b8491;line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:20px;transition:.3s}
+.gallery img:hover{transform:scale(1.025)}
+.banner{background:linear-gradient(120deg,#168b68,#50b990);border-radius:30px;padding:45px 20px;text-align:center;color:white}
+.banner h2{font-size:29px}
+.banner p{margin:12px 0 22px}
+.banner .btn{background:var(--yellow);color:#263448}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-box{background:white;border-radius:22px;padding:27px;box-shadow:0 8px 25px #0000000b}
+.contact-box h3{color:var(--green);margin-bottom:15px}
+.contact-box p{line-height:2.5;color:#667085}
+input,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-family:inherit;font-size:14px}
+textarea{height:100px;resize:vertical}
+footer{background:#193d34;color:white;text-align:center;padding:30px 15px}
+footer p{color:#d6e9df;font-size:13px;margin-top:8px}
+.whatsapp{position:fixed;bottom:20px;left:20px;background:#25D366;color:white;padding:13px 19px;border-radius:40px;text-decoration:none;font-weight:bold;z-index:99;box-shadow:0 5px 20px #0003}
+@media(max-width:750px){
+header{flex-direction:column;gap:12px}
+nav{gap:12px;justify-content:center}
+nav a{font-size:12px}
+.hero{grid-template-columns:1fr;padding:45px 6%;text-align:center}
+.hero h1{font-size:33px}
+.hero img{height:250px}
+section{padding:50px 6%}
+.about,.contact{grid-template-columns:1fr}
+.features{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery img{height:150px}
+.heading h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🌸 الإيمان <span>Nursery</span></div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#about">من نحن</a>
+<a href="#features">مميزاتنا</a>
+<a href="#programs">برامجنا</a>
+<a href="#gallery">الصور</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>
+<h1>حضانة الإيمان<br><span>بداية جميلة لمستقبل طفلك 🌈</span></h1>
+<p>نصنع لأطفالنا عالماً مليئاً بالحب والمرح والتعلم، ونساعد كل طفل على اكتشاف مواهبه وتنمية قدراته في بيئة مليئة بالرعاية والاهتمام.</p>
+<a href="#contact" class="btn">تواصل معنا ❤️</a>
+</div>
+<img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=900" alt="أطفال سعداء">
+</div>
+
+<section id="about">
+<div class="heading">
+<small>تعرف علينا</small>
+<h2>أهلاً بكم في حضانة الإيمان</h2>
+<p>مكان مليء بالحب والتعلم والابتسامة</p>
+</div>
+<div class="about">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=900" alt="تعليم الأطفال">
+<div>
+<h3>طفلك أمانة ومستقبله رسالتنا</h3>
+<p>في حضانة الإيمان نهتم ببناء شخصية الطفل وتنمية مهاراته الفكرية والاجتماعية والإبداعية من خلال أنشطة تعليمية وترفيهية متنوعة، في أجواء مليئة بالرعاية والاهتمام.</p>
+</div>
+</div>
+</section>
+
+<section id="features" style="background:#fff5f2">
+<div class="heading">
+<small>لماذا نحن؟</small>
+<h2>مميزات حضانة الإيمان</h2>
+</div>
+<div class="features">
+<div class="card"><div class="emoji">❤️</div><h3>الحب والاهتمام</h3><p>الاهتمام بكل طفل وتشجيعه على التعلم والنمو.</p></div>
+<div class="card"><div class="emoji">📚</div><h3>تعليم ممتع</h3><p>أنشطة تعليمية تساعد الأطفال على اكتساب المعرفة.</p></div>
+<div class="card"><div class="emoji">🎨</div><h3>تنمية الإبداع</h3><p>رسم وتلوين وألعاب لتنمية الخيال والابتكار.</p></div>
+<div class="card"><div class="emoji">🧸</div><h3>أنشطة متنوعة</h3><p>ألعاب وأنشطة تناسب مراحل نمو الأطفال.</p></div>
+<div class="card"><div class="emoji">🌱</div><h3>بناء الشخصية</h3><p>تعليم التعاون والثقة بالنفس والسلوك الإيجابي.</p></div>
+<div class="card"><div class="emoji">🌈</div><h3>بيئة مبهجة</h3><p>أجواء مشجعة على التعلم واللعب والاكتشاف.</p></div>
+</div>
+</section>
+
+<section class="programs" id="programs">
+<div class="heading">
+<small>نتعلم ونلعب</small>
+<h2>برامجنا التعليمية</h2>
+<p>رحلة تعليمية ممتعة لكل طفل</p>
+</div>
+<div class="features">
+<div class="program-card">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700" alt="تعلم الحروف">
+<div><h3>📖 تعليم الحروف والأرقام</h3><p>التعرف على الحروف والأرقام بطريقة ممتعة وتفاعلية.</p></div>
+</div>
+<div class="program-card">
+<img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=700" alt="الرسم">
+<div><h3>🎨 الرسم والتلوين</h3><p>إطلاق خيال الأطفال وتنمية مهاراتهم الفنية.</p></div>
+</div>
+<div class="program-card">
+<img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=700" alt="اللعب">
+<div><h3>🧩 اللعب والتفاعل</h3><p>ألعاب جماعية لتنمية التواصل والتعاون.</p></div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="heading">
+<small>لحظات جميلة</small>
+<h2>معرض الصور</h2>
+<p>هنا تبدأ ذكريات الطفولة الجميلة</p>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500" alt="أطفال">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500" alt="تعليم">
+<img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=500" alt="لعب">
+<img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=500" alt="رسم">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500" alt="تعلم">
+<img src="https://images.unsplash.com/photo-1544776193-32d404ae6088?w=500" alt="طفولة">
+</div>
+</section>
+
+<section>
+<div class="banner">
+<h2>🌟 ابدأ رحلة طفلك معنا 🌟</h2>
+<p>يسعدنا استقبال استفساراتكم والتعرف على أطفالكم</p>
+<a href="https://wa.me/201113857569" target="_blank" class="btn">احجز واستفسر الآن</a>
+</div>
+</section>
+
+<section id="contact">
+<div class="heading">
+<small>نحن في انتظاركم</small>
+<h2>تواصل مع حضانة الإيمان</h2>
+<p>يسعدنا الرد على جميع استفسارات أولياء الأمور</p>
+</div>
+<div class="contact">
+<div class="contact-box">
+<h3>📞 معلومات التواصل</h3>
+<p>📱 الهاتف: +20 11 13857569</p>
+<p>📍 العنوان: ببا – قرية عمار – بني سويف</p>
+<p>🕒 مواعيد العمل: من 8:30 صباحاً إلى 12 ظهراً</p>
+<br>
+<a href="https://wa.me/201113857569" target="_blank" class="btn">تواصل عبر واتساب 💬</a>
+<br><br>
+<a href="tel:+201113857569" class="btn">اتصل بنا الآن 📞</a>
+</div>
+<div class="contact-box">
+<h3>📝 طلب الاستفسار والتسجيل</h3>
+<input id="parent" placeholder="اسم ولي الأمر">
+<input id="child" placeholder="اسم الطفل">
+<textarea id="message" placeholder="اكتب استفسارك هنا"></textarea>
+<button class="btn" onclick="sendMessage()">إرسال الطلب عبر واتساب</button>
+</div>
+</div>
+</section>
+
+<footer>
+<h2>🌸 حضانة الإيمان - Al Eman Nursery</h2>
+<p>نزرع الحب.. ونصنع المستقبل ❤️</p>
+<p>📍 ببا – قرية عمار – بني سويف</p>
+<p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/201113857569" target="_blank">💬 واتساب الحضانة</a>
+
+<script>
+function sendMessage(){
+let parent=document.getElementById('parent').value.trim();
+let child=document.getElementById('child').value.trim();
+let message=document.getElementById('message').value.trim();
+
+if(!parent||!child||!message){
+alert('من فضلك املأ جميع البيانات');
+return;
+}
+
+let text='السلام عليكم، أريد الاستفسار عن حضانة الإيمان.%0Aاسم ولي الأمر: '+encodeURIComponent(parent)+'%0Aاسم الطفل: '+encodeURIComponent(child)+'%0Aالاستفسار: '+encodeURIComponent(message);
+window.open('https://wa.me/201113857569?text='+text,'_blank');
+}
+</script>
+
+</body>
+</html>
